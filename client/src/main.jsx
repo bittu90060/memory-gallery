@@ -795,7 +795,7 @@ function App() {
           disabled={busy}
         >
           <Camera />
-          Memory Gallery
+          Ansuman Memories Gallery
         </button>
 
         {user && (
@@ -936,7 +936,7 @@ function App() {
 
           <section className="panel">
 
-            <h2>Loading Memory Gallery...</h2>
+            <h2>Loading Ansuman Memories Gallery...</h2>
 
             <p>Please wait.</p>
 
@@ -1473,7 +1473,7 @@ function App() {
       {/* FOOTER */}
 
       <footer>
-        Memory Gallery · Private shared memories
+        Ansuman Memories Gallery · Private shared memories
       </footer>
 
       {/* FILE PREVIEW */}
