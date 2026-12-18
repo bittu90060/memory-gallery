@@ -892,7 +892,7 @@ function App() {
             ✦ &nbsp; CAPTURE · UPLOAD · SHARE &nbsp; ✦
           </span>
 
-          <h1>Memories, together.</h1>
+          <h1>Ansuman Memories, together.</h1>
 
           <p>
             A private space for every beautiful moment.
